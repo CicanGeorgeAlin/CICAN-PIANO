@@ -22,6 +22,10 @@ Open repository Settings → Pages, select **Deploy from a branch**, choose **ma
 
 Expected site: https://cicangeorgealin.github.io/CICAN-PIANO/
 
+## Learning design
+
+The first expanded beginner pathway now introduces posture and relaxed movement, keyboard geography, middle C, the seven note names, black-key naming, finger numbers, first patterns, treble-clef lines and spaces, ledger-line middle C, and basic note values. Interactive staff-reading practice and two public-domain beginner melodies are included as early practice tools. The course is designed to grow in carefully sequenced stages; it is not an accredited university qualification.
+
 ## Next development stages
 Add note-reading and staff notation, rhythm and metronome training, scales and chords, expanded song lessons, MIDI keyboard input, accessibility refinements, and automated browser tests.
 
