@@ -19,6 +19,26 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Validate embedded JavaScript
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          html = Path("index.html").read_text(encoding="utf-8")
+          scripts = re.findall(r"<script(?:\\s[^>]*)?>(.*?)</script>", html, re.S | re.I)
+          if not scripts:
+              raise SystemExit("No inline application script found")
+          Path("/tmp/cican-piano.js").write_text("\\n".join(scripts), encoding="utf-8")
+          for asset in ["manifest.json", "service-worker.js", "favicon.svg", "icon-192.svg", "icon-512.svg"]:
+              if not Path(asset).is_file():
+                  raise SystemExit(f"Missing required app asset: {asset}")
+          print(f"Found {len(scripts)} inline script(s) and all required app assets.")
+          PY
+          node --check /tmp/cican-piano.js
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload site
