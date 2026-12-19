@@ -5,8 +5,9 @@
 ## First release
 - Responsive, playable two-octave keyboard with browser-generated tones (Web Audio API).
 - Note names and note/frequency feedback.
-- Seven guided beginner lessons.
-- Note-finding practice exercise and a first five-note melody.
+- 14 sequenced beginner lessons, from posture and keyboard geography to treble-clef reading and basic rhythm.
+- Interactive note-finding and treble-staff reading exercises.
+- Two first-repertoire melodies: Mary Had a Little Lamb and Ode to Joy.
 - Local progress tracking; no account, subscription, API key, or backend required.
 - Touchscreen and computer keyboard support.
 
@@ -24,9 +25,9 @@ Expected site: https://cicangeorgealin.github.io/CICAN-PIANO/
 
 ## Learning design
 
-The first expanded beginner pathway now introduces posture and relaxed movement, keyboard geography, middle C, the seven note names, black-key naming, finger numbers, first patterns, treble-clef lines and spaces, ledger-line middle C, and basic note values. Interactive staff-reading practice and two public-domain beginner melodies are included as early practice tools. The course is designed to grow in carefully sequenced stages; it is not an accredited university qualification.
+The 14-lesson beginner pathway introduces posture and relaxed movement, keyboard geography, middle C, the seven note names, black-key naming, finger numbers, first patterns, treble-clef lines and spaces, ledger-line middle C, and basic note values. Interactive staff-reading practice and two beginner melodies are included as early practice tools. The course is designed to grow in carefully sequenced stages; it is not an accredited university qualification.
 
 ## Next development stages
-Add note-reading and staff notation, rhythm and metronome training, scales and chords, expanded song lessons, MIDI keyboard input, accessibility refinements, and automated browser tests.
+Next stages: expand lessons into teacher-led demonstrations and checks; add bass clef and grand staff, rhythm and metronome training, scales and chords, richer song lessons, MIDI keyboard input, accessibility refinements, and automated browser tests.
 
 The initial keyboard uses synthesized tones rather than sampled concert-grand recordings.
